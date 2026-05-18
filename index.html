@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box">
+<div id="welcomeBox" class="hidden">
+<div class="emoji"></div>
+<h2 id="welcomeText"></h2>
+<button onclick="logout()" class="submit">Logout</button>
+</div>
+<form id="loginForm">
+<div class="emoji"></div>
+<h2>Login</h2>
+<input type="text" id="loginEmail" placeholder="Email">
+<div id="loginEmailError" class="error"></div>
+<div class="password-box">
+<input type="password" id="loginPassword" placeholder="Password">
+<button 
+type="button"
+class="toggle-btn"
+onclick="togglePassword('loginPassword', this)">
+Show
+</button>
+</div>
+<div id="loginPasswordError" class="error"></div>
+<button type="submit" class="submit">Sign In</button>
+<div class="link">
+Don't have an account?
+<span onclick="showSignup()">Create one </span>
+</div>
+</form>
+  
+<form id="signupForm" class="hidden">
+ <div class="emoji"></div>
+ <h2>Sign Up</h2>
+<input type="text" id="name" placeholder="Name">
+<div id="nameError" class="error"></div>
+
+<input type="text" id="signupEmail" placeholder="Email">
+<div id="signupEmailError" class="error"></div>
+<div class="password-box">
+<input type="password" id="signupPassword" placeholder="Password">
+<button 
+type="button"
+class="toggle-btn"
+onclick="togglePassword('signupPassword', this)">
+Show
+</button>
+</div>
+
+<div id="signupPasswordError" class="error"></div>
+
+<button type="submit" class="submit">Create Account</button>
+
+<div class="link">
+Already have an account?
+<span onclick="showLogin()">Sign In </span>
+</div>
+</form>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
